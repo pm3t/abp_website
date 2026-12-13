@@ -20,7 +20,7 @@ export default async function handler(req, res) {
 
     const submission = {
       ...body,
-      target_email: 'anugerahbaktiprima@gmail.com',
+      target_email: 'info@abpcloud.my.id',
       timestamp: formattedTime,
       id: 'LEAD-' + Date.now()
     };

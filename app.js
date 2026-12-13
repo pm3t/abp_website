@@ -8,12 +8,12 @@
  * ========================================== */
 const CONFIG = {
   companyName: 'PT. Anugerah Bakti Prima',
-  email: 'anugerahbaktiprima@gmail.com',
+  email: 'info@abpcloud.my.id',
   phoneDisplay: '0815-8488-9915',
   phoneWA: '6281584889915',
-  address: 'Villa Gunung Lestari Jl. Rinjani II Blok F2 No. 5 Jombang Ciputat Tangerang Selatan 15414',
+  address: '',
   // Form dikirim ke email via FormSubmit (tanpa backend). Submit pertama memerlukan aktivasi dari inbox email tujuan.
-  formEndpoint: 'https://formsubmit.co/ajax/anugerahbaktiprima@gmail.com',
+  formEndpoint: 'https://formsubmit.co/ajax/info@abpcloud.my.id',
   // GANTI dengan rekening resmi perusahaan sebelum go-live
   bankAccounts: [
     { bank: 'BCA', number: '6090260021', holder: 'Bayu Nurcahyono' },
@@ -762,7 +762,7 @@ function setupNavigation() {
   const footerContact = document.querySelector('.footer-contact-mini');
   if (footerContact) {
     footerContact.innerHTML = `
-      <div>📍 ${escapeHtml(CONFIG.address)}</div>
+      ${CONFIG.address ? `<div>📍 ${escapeHtml(CONFIG.address)}</div>` : ''}
       <div>✉️ <a href="mailto:${CONFIG.email}">${escapeHtml(CONFIG.email)}</a></div>
       <div>📞 <a href="https://wa.me/${CONFIG.phoneWA}" target="_blank">${escapeHtml(CONFIG.phoneDisplay)}</a></div>
     `;
@@ -2322,10 +2322,11 @@ function renderContactPage(container) {
         <div class="contact-info-card">
           <h3 style="color:#fff; margin-bottom:8px;">${CONFIG.companyName}</h3>
           <p style="color:rgba(255,255,255,0.65); font-size:14px; margin:0 0 10px;">Operator Marketplace SaaS Indonesia</p>
+          ${CONFIG.address ? `
           <div class="contact-info-item">
             <div class="contact-icon-box">📍</div>
             <div><strong>Alamat</strong><div style="color:rgba(255,255,255,0.75); font-size:14px;">${CONFIG.address}</div></div>
-          </div>
+          </div>` : ''}
           <div class="contact-info-item">
             <div class="contact-icon-box">✉️</div>
             <div><strong>Email</strong><div><a href="mailto:${CONFIG.email}" style="color:#A5B4FC; font-size:14px;">${CONFIG.email}</a></div></div>
@@ -2338,7 +2339,7 @@ function renderContactPage(container) {
             <div class="contact-icon-box">🕘</div>
             <div><strong>Jam Layanan</strong><div style="color:rgba(255,255,255,0.75); font-size:14px;">Senin–Jumat, 08.00–17.00 WIB</div></div>
           </div>
-          <iframe title="Peta lokasi" src="https://www.google.com/maps?q=${encodeURIComponent(CONFIG.address)}&output=embed" style="width:100%; height:200px; border:0; border-radius:12px; margin-top:14px;" loading="lazy"></iframe>
+          ${CONFIG.address ? `<iframe title="Peta lokasi" src="https://www.google.com/maps?q=${encodeURIComponent(CONFIG.address)}&output=embed" style="width:100%; height:200px; border:0; border-radius:12px; margin-top:14px;" loading="lazy"></iframe>` : ''}
         </div>
 
         <div class="checkout-card" style="margin:0;">
@@ -2621,7 +2622,7 @@ function renderInvoicePage(container, orderNo) {
           <div class="invoice-top">
             <div>
               <div class="mark"><div class="mark-logo-box">ABP</div><div class="mark-text-group"><span class="mark-title">${CONFIG.companyName}</span><span class="mark-subtitle">SaaS Marketplace</span></div></div>
-              <div style="font-size:12.5px; color:var(--ink-muted); margin-top:10px; max-width:42ch;">${CONFIG.address}<br>${CONFIG.email} · ${CONFIG.phoneDisplay}</div>
+              <div style="font-size:12.5px; color:var(--ink-muted); margin-top:10px; max-width:42ch;">${CONFIG.address ? `${CONFIG.address}<br>` : ''}${CONFIG.email} · ${CONFIG.phoneDisplay}</div>
             </div>
             <div style="text-align:right;">
               <div style="font-size:26px; font-weight:800; letter-spacing:0.04em;">INVOICE</div>
