@@ -343,7 +343,7 @@ const PRODUCTS = [
   {
     id: 'eklesia', name: 'CMS Eklesia', vendor: 'abp', category: 'community', color: '#E8862B',
     tagline: 'Manajemen Gereja', sector: 'Keagamaan / Gereja',
-    onboarding: 12000000, monthly: 1400000, unit: 'Gereja', unitLabel: 'Per Gereja/Bulan',
+    onboarding: 12000000, monthly: 600000, unit: 'Gereja', unitLabel: 'Per Gereja/Bulan',
     thumb: 0, rating: 4.9,
     desc: 'Data jemaat & penggembalaan, keuangan persembahan multi-kantong, jadwal pelayan, presensi, komsel, dan aplikasi jemaat.',
     highlights: ['Keuangan persembahan transparan', 'Kartu jemaat & lawatan', 'Jadwal pelayan bebas bentrok'],
@@ -367,7 +367,7 @@ const PRODUCTS = [
   {
     id: 'akadex', name: 'Akadex', vendor: 'abp', category: 'edu', color: '#6366F1',
     tagline: 'Sistem Akademik Perguruan Tinggi', sector: 'Perguruan Tinggi',
-    onboarding: 18000000, monthly: 2750000, unit: 'Perguruan Tinggi', unitLabel: 'Per PT/Bulan',
+    onboarding: 18000000, monthly: 4500000, unit: 'Perguruan Tinggi', unitLabel: 'Per PT/Bulan',
     thumb: 0, rating: 4.8,
     desc: 'SIAKAD multi-tenant untuk kampus kecil–menengah: KRS, presensi, nilai & KHS, tagihan SPP, dan sinkronisasi Neo Feeder PDDIKTI.',
     highlights: ['KRS online & perwalian', 'Nilai, DPNA, EDOM & KHS', 'Sinkronisasi Neo Feeder PDDIKTI'],
